@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "b5e6bf17997306adab38ffa81ca8b015",
+    "content-hash": "6f81f14f00ec4bd48d1d3e64a1344b0d",
     "packages": [
         {
             "name": "league/climate",

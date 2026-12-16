@@ -24,7 +24,7 @@
   "homepage": "https://github.com/silverorange/xml-rpc-ajax",
   "require": {
     "php": ">=8.2",
-    "silverorange/swat": "^7.0.0"
+    "silverorange/swat": "^7.0.0 || ^8.0.0"
   },
   "require-dev": {
     "friendsofphp/php-cs-fixer": "3.88.2",
